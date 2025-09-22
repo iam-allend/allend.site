@@ -3,21 +3,29 @@
 namespace App\Http\Controllers;
 
 use Illuminate\View\View;
+use App\Models\FieldExperience;
+use App\Models\Portofolio;
+
 
 class Home extends Controller {
-    public function index(): View {
 
+
+    public function index(): View 
+    {
         return view('pages.home', [
-            'projects' => $this->getProjects(),
-            'skills' => $this->getSkills(),
-            'tittle' => 'ALLEND',
+            'projects'         => $this->getProjects(),
+            'skills'           => $this->getSkills(),
+            'fieldExperiences' => FieldExperience::orderBy('sort_order', 'asc')->get(),
+            'portfolios'       => Portofolio::with(['fieldExperience', 'images', 'techs'])->latest()->get(),
+            'tittle'           => 'ALLEND',
         ]);
     }
+
 
     public function portofolio(): View {
         return view('pages.portofolio', [
             'projects' => $this->getProjects(),
-            'tittle' => 'Portofolio',
+            'tittle'   => 'Portofolio',
         ]);
     }
 
@@ -29,7 +37,6 @@ class Home extends Controller {
                 'technologies' => ['VueJS', 'HTML5', 'API'],
                 'description' => 'Aplikasi pemantau cuaca yang menampilkan laporan cuaca real-time untuk kota mana pun.'
             ],
-            // Tambahkan project lainnya...
         ];
     }
 
@@ -40,4 +47,15 @@ class Home extends Controller {
             'Web' => ['HTML', 'CSS', 'Bootstrap']
         ];
     }
+
+    public function portfolioByField($id): View {
+        $field = FieldExperience::with('portofolios')->findOrFail($id);
+
+        return view('pages.portofolio_field', [
+            'field' => $field,
+            'projects' => $field->portofolios,
+            'tittle' => 'Portofolio - ' . $field->title,
+        ]);
+    }
+
 }

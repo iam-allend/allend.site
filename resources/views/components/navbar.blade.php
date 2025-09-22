@@ -31,27 +31,15 @@
                       <!-- lvl 2 nav link -->
                       <li class="menu-item"><a href="web.html">Web Projects</a></li>
                       <!-- lvl 2 nav link -->
-                      <li class="menu-item"><a href="iot.html">Mobile Projects</a></li>
+                      <li class="menu-item"><a href="iot.html">IoT Projects</a></li>
                       <!-- lvl 2 nav link -->
-                      <li class="menu-item"><a href="microcontroller.html">Featured Design </a></li>
+                      <li class="menu-item"><a href="microcontroller.html">Microcontroller</a></li>
                     </ul>
                     <!-- sub menu end -->
                   </li>
-                  <li class="menu-item"><a href="index.html">Blog</a></li>
-                  <!-- menu item -->
-
                 </ul>
                 <!-- menu list end -->
               </nav>
-              <!-- menu end -->
-              <!-- Theme change -->
-              <ul class="art-language-change">
-                <!-- Theme item -->
-                <li title="Light Theme not yet complete"><a href="#."><i class="far fa-lightbulb"></i></a></li>
-                <!-- Theme item -->
-                <li class="art-active-lang" title="Dark Theme"><a href="#."><i class="fa fa-lightbulb"></i></a></li>
-              </ul>
-              <!-- Theme change end -->
             </div>
             <!-- scroll frame end -->
           </div>

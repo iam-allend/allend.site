@@ -5,7 +5,7 @@
     <meta name="google-site-verification" content="vuyjo4ub0R_bzmGs6DigIh7oddA5D-MrUq7SHKKeCt0" />
     <meta name="google-site-verification" content="gRJjuXNy14R7YgVxUpK5oIht16ICHTRFe-bDoVW0Lj8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $tittle ?? 'Portfolio' }}</title>
+    <title>{{ $tittle ?? 'Anur Mustakim' }}</title>
 
     <link rel="shortcut icon" href="{{ asset('storage/img/logo.webp') }}" type="image/x-icon">
     <!-- bootstrap css -->

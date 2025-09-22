@@ -1,11 +1,11 @@
       <!-- Sidebar -->
-      <div class="sidebar" data-background-color="dark">
+      <div class="sidebar sidebar-style-2" data-background-color="dark">
         <div class="sidebar-logo">
           <!-- Logo Header -->
           <div class="logo-header" data-background-color="dark">
             <a href="index.html" class="logo">
               <img
-                src="assets/img/kaiadmin/logo_light.svg"
+                src="{{ asset('storage/backend/img/kaiadmin/logo_light.svg'); }}"
                 alt="navbar brand"
                 class="navbar-brand"
                 height="20"
@@ -25,10 +25,12 @@
           </div>
           <!-- End Logo Header -->
         </div>
+
         <div class="sidebar-wrapper scrollbar scrollbar-inner">
           <div class="sidebar-content">
             <ul class="nav nav-secondary">
-              <li class="nav-item active">
+
+              <li class="nav-item {{ in_array($title ?? '', ['Dashboard']) ? 'active' : '' }}">
                 <a
                   data-bs-toggle="collapse"
                   href="#dashboard"
@@ -39,9 +41,19 @@
                   <p>Dashboard</p>
                   <span class="caret"></span>
                 </a>
-                <div class="collapse" id="dashboard">
+                <div class="collapse {{ in_array($title ?? '', ['Dashboard']) ? 'show' : '' }}" id="dashboard">
                   <ul class="nav nav-collapse">
-                    <li>
+                    <li class="{{ in_array($title ?? '', ['Dashboard']) ? 'active' : '' }}">
+                      <a href="{{ route('admin.dashboard') }}">
+                        <span class="sub-item">Dashboard</span>
+                      </a>
+                    </li>
+                    <li class="">
+                      <a href="../demo1/index.html">
+                        <span class="sub-item">Dashboard 1</span>
+                      </a>
+                    </li>
+                    <li class="">
                       <a href="../demo1/index.html">
                         <span class="sub-item">Dashboard 1</span>
                       </a>
@@ -49,12 +61,84 @@
                   </ul>
                 </div>
               </li>
+
+              <li class="nav-section">
+                <span class="sidebar-mini-icon">
+                  <i class="fa fa-ellipsis-h"></i>
+                </span>
+                <h4 class="text-section">Data Web</h4>
+              </li>
+
+              <li class="nav-item {{ in_array($title ?? '', ['Portofolio']) ? 'active' : '' }}">
+                <a
+                  data-bs-toggle="collapse"
+                  href="#portofolio"
+                  class="collapsed"
+                  aria-expanded="false"
+                >
+                  <i class="fas fa-home"></i>
+                  <p>Portofolio</p>
+                  <span class="caret"></span>
+                </a>
+                <div class="collapse {{ in_array($title ?? '', ['Portofolio']) ? 'show' : '' }}" id="portofolio">
+                  <ul class="nav nav-collapse">
+                    <li class="{{ in_array($title ?? '', ['Portofolio']) ? 'active' : '' }}">
+                      <a href="{{ route('admin.portofolio.index') }}">
+                        <span class="sub-item">Portofolio</span>
+                      </a>
+                    </li>
+                    <li class="">
+                      <a href="../demo1/index.html">
+                        <span class="sub-item">test</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="nav-item {{ in_array($title ?? '', ['Portofolio']) ? 'active' : '' }}">
+                <a href="{{ route('admin.portofolio.index') }}">
+                  <i class="fas fa-th"></i>
+                  <p>Portofolio</p>
+                  <span class="badge badge-success">4</span>
+                </a>
+              </li>
+              <li class="nav-item {{ in_array($title ?? '', ['Field Experience']) ? 'active' : '' }}">
+                <a href="{{ route('admin.field-experience.index') }}">
+                  <i class="fab fa-gitter"></i>
+                  <p>Field Of Experience</p>
+                  <span class="badge badge-success">4</span>
+                </a>
+              </li>
+              <li class="nav-item {{ in_array($title ?? '', ['Skill Types']) ? 'active' : '' }}">
+                <a href="{{ route('admin.skilltype.index') }}">
+                  <i class="fab fa-gitter"></i>
+                  <p>Skill Types</p>
+                  <span class="badge badge-success">4</span>
+                </a>
+              </li>
+              <li class="nav-item {{ in_array($title ?? '', ['Tech']) ? 'active' : '' }}">
+                <a href="{{ route('admin.tech.index') }}">
+                  <i class="fab fa-gitter"></i>
+                  <p>Tech List</p>
+                  <span class="badge badge-success">4</span>
+                </a>
+              </li>
+              <li class="nav-item {{ in_array($title ?? '', ['CV']) ? 'active' : '' }}">
+                <a href="{{ route('admin.cv.index') }}">
+                  <i class="fab fa-gitter"></i>
+                  <p>CV Data</p>
+                  <span class="badge badge-success">4</span>
+                </a>
+              </li>
+
               <li class="nav-section">
                 <span class="sidebar-mini-icon">
                   <i class="fa fa-ellipsis-h"></i>
                 </span>
                 <h4 class="text-section">Components</h4>
               </li>
+              
               <li class="nav-item">
                 <a data-bs-toggle="collapse" href="#base">
                   <i class="fas fa-layer-group"></i>

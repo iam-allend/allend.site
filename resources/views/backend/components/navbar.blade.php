@@ -6,7 +6,7 @@
             <div class="logo-header" data-background-color="dark">
               <a href="index.html" class="logo">
                 <img
-                  src="assets/img/kaiadmin/logo_light.svg"
+                  src="{{ asset('storage/backend/img/kaiadmin/logo_light.svg'); }}"
                   alt="navbar brand"
                   class="navbar-brand"
                   height="20"
@@ -104,7 +104,7 @@
                           <a href="#">
                             <div class="notif-img">
                               <img
-                                src="assets/img/jm_denis.jpg"
+                                src="{{ asset('storage/backend/img/jm_denis.jpg'); }}"
                                 alt="Img Profile"
                               />
                             </div>
@@ -117,7 +117,7 @@
                           <a href="#">
                             <div class="notif-img">
                               <img
-                                src="assets/img/chadengle.jpg"
+                                src="{{ asset('storage/backend/img/chadengle.jpg'); }}"
                                 alt="Img Profile"
                               />
                             </div>
@@ -130,7 +130,7 @@
                           <a href="#">
                             <div class="notif-img">
                               <img
-                                src="assets/img/mlane.jpg"
+                                src="{{ asset('storage/backend/img/mlane.jpg'); }}"
                                 alt="Img Profile"
                               />
                             </div>
@@ -145,7 +145,7 @@
                           <a href="#">
                             <div class="notif-img">
                               <img
-                                src="assets/img/talha.jpg"
+                                src="{{ asset('storage/backend/img/talha.jpg'); }}"
                                 alt="Img Profile"
                               />
                             </div>
@@ -213,7 +213,7 @@
                           <a href="#">
                             <div class="notif-img">
                               <img
-                                src="assets/img/profile2.jpg"
+                                src="{{ asset('storage/backend/img/profile2.jpg'); }}"
                                 alt="Img Profile"
                               />
                             </div>
@@ -331,7 +331,7 @@
                   >
                     <div class="avatar-sm">
                       <img
-                        src="assets/img/profile.jpg"
+                        src="{{ asset('storage/backend/img/profile.jpg'); }}"
                         alt="..."
                         class="avatar-img rounded-circle"
                       />
@@ -347,7 +347,7 @@
                         <div class="user-box">
                           <div class="avatar-lg">
                             <img
-                              src="assets/img/profile.jpg"
+                              src="{{ asset('storage/backend/img/profile.jpg'); }}"
                               alt="image profile"
                               class="avatar-img rounded"
                             />
